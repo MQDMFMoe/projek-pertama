@@ -1,0 +1,99 @@
+/* 1. Reset & Soft Typography */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* 2. Dark, Warm, Relaxing Background */
+body {
+    background-color: #1a1c1e; /* Deep, non-glare charcoal */
+    color: #e2e2e4; /* Soft white/light gray (never pure #fff) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* 3. Smooth, Low-Contrast Card */
+.container {
+    background-color: #282a2d; /* Slightly lighter charcoal for contrast */
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid #3f4246; /* Very subtle border */
+}
+
+/* 4. Muted, Calming Header */
+h1 {
+    font-size: 1.6rem;
+    color: #ffb86c; /* Warm, soft pastel orange/amber */
+    margin-bottom: 1.8rem;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+/* 5. Easy-to-Read Form Groups */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+    color: #9ab3c6; /* Muted slate blue (relaxing wavelength) */
+}
+
+/* 6. Soft, Non-Glare Inputs */
+input[type="text"],
+select {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-size: 0.95rem;
+    border: 1px solid #4f5358;
+    border-radius: 8px;
+    background-color: #202225; /* Dark background fields */
+    color: #e2e2e4;
+    transition: all 0.2s ease;
+}
+
+/* Smooth, subtle glow when active */
+input[type="text"]:focus,
+select:focus {
+    outline: none;
+    border-color: #8be9fd; /* Soft pastel cyan */
+    box-shadow: 0 0 0 3px rgba(139, 233, 253, 0.15);
+}
+
+/* 7. Muted Pastel Button (Easy on the eyes) */
+button[type="submit"] {
+    width: 100%;
+    padding: 0.9rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a1c1e; /* Dark text on light background for readability */
+    background-color: #50fa7b; /* Soft, pastel mint green */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    margin-top: 0.5rem;
+}
+
+/* Soft Hover State */
+button[type="submit"]:hover {
+    background-color: #40e06b; /* Slightly richer, but still soft green */
+}
+
+button[type="submit"]:active {
+    transform: scale(0.99);
+}
